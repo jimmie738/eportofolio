@@ -3,6 +3,7 @@
 Hej! Jag pluggar civilingenjör i informationsteknik på KTH och bor i Solna. Här samlar jag sånt jag har byggt.
 
 Mejl: jimmieki@kth.se
+
 LinkedIn: https://www.linkedin.com/in/jimmie-k/
 
 ## Skyltplattformen
