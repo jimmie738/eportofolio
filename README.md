@@ -10,6 +10,8 @@ LinkedIn: https://www.linkedin.com/in/jimmie-k/
 
 I augusti 2026 började jag bygga en tjänst i mitt företag Synlig Lokalt. Idén är att små butiker, typ kaféer och frisörer, ska kunna ha snygga tv-skärmar i butiken utan att behöva göra innehållet själva. Man tar ett foto på en vara i mobilen, skriver vad den kostar, och så blir det en skylt på tv:n och ett inlägg till Instagram. Några butiker använder det på riktigt nu.
 
+Vill du testa själv finns det på https://synliglokalt.se
+
 Jag har byggt allt själv: appen kunden använder (React), programmet som körs på tv:n, backend i Node/TypeScript och databasen i Supabase. Jag har tagit mycket hjälp av Claude Code när jag kodat, men det är jag som bestämt hur allt ska fungera och som fått felsöka när en skärm hos en kund inte startar.
 
 En grej jag är nöjd med: vi hade 33 olika utseenden på skyltarna, men när jag kollade i databasen använde butikerna bara 9 av dem. Så jag rensade och tog bort 7 stycken, bland annat ett som klippte av långa ord.
