@@ -1,66 +1,39 @@
 # Jimmie Kiorpanagiotis – E-portfolio
 
-**KTH Civilingenjör Informationsteknik (pågående)**  
-Solna, Sverige  
-Email: jimmieki@kth.se  
-LinkedIn: https://www.linkedin.com/in/jimmie-k/  
+Jag läser civilingenjör i informationsteknik på KTH (CINTE) och bor i Solna. Det jag tycker är roligast är att bygga saker som faktiskt används och att jobba med data för att se vad som fungerar och inte.
 
-## About
-Jag är KTH-student inom informationsteknik med fokus på data analytics och datadrivna förbättringar. Jag gillar att jobba med verklig data där man behöver få ordning på kvalitet, bygga tydliga KPI:er och göra analys som går att använda i beslut.
+- E-post: jimmieki@kth.se
+- LinkedIn: https://www.linkedin.com/in/jimmie-k/
 
-Det här är min E-portfolio med konkreta exempel på projekt och arbete som visar vad jag kan bidra med i roller inom data analytics och junior data science.
+## Skyltplattformen (mitt eget företag, Synlig Lokalt)
 
-## Skills
-- **Python**: pandas, datarensning, validering, analys
-- **SQL**: joins, aggregat, kvalitetstester, felsökning
-- **Power BI**: datamodellering, dashboards, KPI:er, DAX-grunder
-- **Datakvalitet**: checks, avvikelser, konsekventa definitioner
-- **Kommunikation**: tydlig rapportering och samarbete med stakeholders
-- **Git**: versionshantering (grund)
+Sedan augusti 2026 bygger jag en tjänst för små butiker, som kaféer, restauranger och frisörer, som vill ha digitala skärmar men inte har tid eller pengar att göra innehållet själva. Butiken tar ett foto av en vara i mobilen och skriver ett par ord, sedan gör plattformen en färdig skylt till tv:n i butiken och ett inlägg till Instagram av samma bild. Den används av riktiga kunder i dag.
 
-## Projects
-Här är projekt jag kan stå för och som är relevanta för data analytics och datakvalitet.  
-Jag fyller på med länkar, kod och korta rapporter löpande.
+Det jag har byggt:
 
-### 1) Sales KPI Dashboard (Power BI, SQL)
-**Syfte:** Skapa en tydlig uppföljning av försäljning och KPI:er samt minska manuell rapportering.  
-**Vad jag gjorde:**
-- Byggde en **datamodell i Power BI** med KPI:er för försäljning och kunduppföljning
-- Skrev **SQL-frågor** för att hämta och strukturera data till rapportering
-- Standardiserade definitioner av KPI:er för att få stabila rapporter över tid
-**Resultat:**
-- Minskat rapporteringstid från cirka **2 timmar till 10 minuter**
-**Material:**
-- Dashboard screenshots: `./assets/sales-dashboard/`
-- Beskrivning: `./projects/sales-dashboard/README.md`
+- **En mobilapp för kunden** (React) där man fotar, väljer och godkänner skyltar.
+- **En skärmklient** som körs på tv:n i butiken. Den sparar skyltarna lokalt så att den fortsätter visa något även när nätet strular.
+- **Ett API i Node/TypeScript** som gör om kundens foto till en skylt i 1920×1080 och till inlägg i olika format.
+- **En databas i PostgreSQL (Supabase)** med regler så att varje butik bara kommer åt sin egen data.
+- **Automatiska tester** för de viktigaste delarna.
 
-### 2) Data-driven E-commerce Optimization (Python, Excel)
-**Syfte:** Identifiera förbättringar i kampanjer och segmentering utifrån kund- och försäljningsdata.  
-**Vad jag gjorde:**
-- Analyserade kampanj- och kunddata för att hitta mönster och avvikelser
-- Tog fram rekommendationer för budget och budskap baserat på analys
-- Satte upp enkel uppföljning av nyckeltal för att kunna mäta effekter
-**Material:**
-- Analysanteckningar: `./projects/ecommerce-optimization/README.md`
+Jag har använt AI-verktyget Claude Code mycket när jag skrivit koden. Kraven, hur systemet hänger ihop och vad som ska testas har jag bestämt själv, och jag har fått sätta mig in i ganska mycket för att kunna felsöka när något inte funkar ute hos en kund.
 
-### 3) Data Quality Checks (SQL, Python) (pågående)
-**Syfte:** Bygga enkla datakvalitetskontroller som kan återanvändas.  
-**Exempel på checks:**
-- Duplicates, missing values, range checks
-- Consistency mellan källor och tabeller
-**Material:**
-- SQL checks: `./projects/data-quality-checks/sql/`
-- Python checks: `./projects/data-quality-checks/python/`
+**Ett exempel på hur jag använt data:** Plattformen hade 33 olika utseenden för skyltar. När jag räknade i databasen vilka butikerna faktiskt använde var det bara 9. Det använde jag när jag rensade bland dem. Jag tog bort 7 utseenden, bland annat några som andra gjorde bättre och ett som klippte av långa ord. Nu blir det enklare för kunderna att välja.
 
-## Experience (kort)
-- **Account Executive, CG Communication / Fem Sverige** (2022–pågående)  
-  Dataunderlag i Power BI och SQL för uppföljning, planering och beslut.
-- **Marknadsförare digital handel, Grekisk Livs** (2024–2025)  
-  Datadriven uppföljning och optimering av onlineförsäljning.
+### Det här kan du titta på
 
-## How to contact me
-Email: jimmieki@kth.se  
-LinkedIn: https://www.linkedin.com/in/jimmie-k/
+- [`spellista/`](./spellista/) – koden som avgör vad en skärm ska visa just nu, med tester. Den förklaras i en egen README.
+- [`bilder/`](./bilder/) – alla skyltutseenden ritade för en restaurang och en frisör. Samma kod ritar kundernas riktiga skyltar.
 
-## Notes
-Den här portfolion innehåller bara material jag kan dela publikt. Inga kunddata eller interna dokument publiceras.
+Resten av koden ligger inte publikt eftersom den är företagets produkt.
+
+![Skyltar för en restaurang](./bilder/skyltar-restaurang.jpg)
+
+## Från tidigare jobb
+
+På CG Communication / Fem Sverige (2022–pågående) och Grekisk Livs (2024–2025) har jag jobbat med försäljningsdata i Power BI, SQL, Python och Excel, bland annat en dashboard som kortade rapporteringen från ungefär två timmar till tio minuter. Den koden och datan tillhör arbetsgivarna, så den kan jag inte visa här.
+
+## Kunskaper
+
+Python, SQL, TypeScript/JavaScript, React, Java, C, Power BI, PostgreSQL och Git.
