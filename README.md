@@ -14,10 +14,7 @@ Jag har byggt allt själv: appen kunden använder (React), programmet som körs 
 
 En grej jag är nöjd med: vi hade 33 olika utseenden på skyltarna, men när jag kollade i databasen använde butikerna bara 9 av dem. Så jag rensade och tog bort 7 stycken, bland annat ett som klippte av långa ord.
 
-Koden för hela plattformen är inte publik, men jag har lagt upp en del av den här:
-
-- [spellista](./spellista/) är koden som räknar ut vad tv:n ska visa just nu (t.ex. lunchmenyn bara 11–14). Testerna ligger med.
-- [bilder](./bilder/) visar hur skyltarna ser ut för en påhittad restaurang och frisör.
+Koden är företagets och ligger inte publikt, men i [bilder](./bilder/) kan man se hur skyltarna ser ut för en påhittad restaurang och frisör.
 
 ![Skyltar för en restaurang](./bilder/skyltar-restaurang.jpg)
 
